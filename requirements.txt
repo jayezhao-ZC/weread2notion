@@ -2,3 +2,6 @@ requests
 notion-client
 python-dotenv
 retrying
+Pillow
+imagehash
+opencv-python
